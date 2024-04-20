@@ -1,7 +1,3 @@
-# Contents:
-
-[:contents]
-
 # Abount Anim To Sprite:
 ## Store URL:
 
