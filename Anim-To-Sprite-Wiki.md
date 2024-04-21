@@ -1,5 +1,5 @@
 # Brief
-[!(http://img.youtube.com/vi/KqNqgr5-3NU/0.jpg)](https://youtu.be/KqNqgr5-3NU)  
+[![BriefA2S](http://img.youtube.com/vi/KqNqgr5-3NU/0.jpg)](https://youtu.be/KqNqgr5-3NU)  
 Anim To Sprite can make pattern-animation texture from animated skeletalmeshes, supporting multi-direction, outlines.  
 Normal maps are also created, allowing sprites to be expressed with a rich lighting effect.  
 
