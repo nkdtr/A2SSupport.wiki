@@ -1,0 +1,1 @@
+A2S supports creating Paper2D assets.
