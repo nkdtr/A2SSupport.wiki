@@ -1,14 +1,14 @@
-# About:
+# Brief
+[(http://img.youtube.com/vi/KqNqgr5-3NU/0.jpg)](https://youtu.be/KqNqgr5-3NU)  
+Anim To Sprite can make pattern-animation texture from animated skeletalmeshes, supporting multi-direction, outlines.  
+Normal maps are also created, allowing sprites to be expressed with a rich lighting effect.  
+
+# About
 ## Store URL:
 [https://www.unrealengine.com/marketplace/ja/product/9b7b7956a8664490ad4c9e62f5af44a5](https://www.unrealengine.com/marketplace/ja/product/9b7b7956a8664490ad4c9e62f5af44a5)
 
 ## Support
 mail : nkdtr2011@gmail.com
-
-# Brief
-[youtu.be](https://youtu.be/KqNqgr5-3NU)  
-Anim To Sprite can make pattern-animation texture from animated skeletalmeshes, supporting multi-direction, outlines.  
-Normal maps are also created, allowing sprites to be expressed with a rich lighting effect.  
 
 # Features
 ## Paper2D/ZD compatibility
