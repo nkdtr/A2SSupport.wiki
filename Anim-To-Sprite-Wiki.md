@@ -1,12 +1,53 @@
-# Abount Anim To Sprite:
+# About:
 ## Store URL:
-
 [https://www.unrealengine.com/marketplace/ja/product/9b7b7956a8664490ad4c9e62f5af44a5](https://www.unrealengine.com/marketplace/ja/product/9b7b7956a8664490ad4c9e62f5af44a5)
 
-## Support:  
+## Support
 mail : nkdtr2011@gmail.com
 
-## What's New:
+# Brief
+[youtu.be](https://youtu.be/KqNqgr5-3NU)  
+Anim To Sprite can make pattern-animation texture from animated skeletalmeshes, supporting multi-direction, outlines.  
+Normal maps are also created, allowing sprites to be expressed with a rich lighting effect.  
+
+# Features
+## Paper2D/ZD compatibility
+[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/09/14/065405)  
+
+## Editor
+### Editor Utility Widget
+Equipped with Editor Utility Widget to capture textures and data for rendering sprites.  
+There are various capturing options and preview sprite.  
+-various options:  
+  -directions  
+  -model (skeletal mesh / actor)  
+  -outlines  
+  -texture resolution  
+-preview with animation and lighting
+
+### Export and import
+Textures can be exported (as tga) and retouched with photoshop or other image editors.
+
+more about the editor  
+[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212733)
+
+## Runtime:
+### Rendering:
+Sprites are drawn as billboards(camera-faced) or quads, ordinary lit or toon.  
+  
+Multi-direction supported.  
+Good for quarter-view, too.  
+more about runtime functionalities  
+[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212717)
+
+## Limitations / Known issues:
+Not very good with Virtual Shadow Maps  
+It can cause artifacts in shadows  
+Translucency capture is not supported  
+When capturing, "PixelDepthOffset" in the material removes the pixel  
+(it has 262144 times effect in orthographic view : probably an engine bug)  
+
+## Release notes
 ### Ver1.9.4 (2024/3/12)
 -Added a tool bar button to launch the capture tool
 
@@ -80,48 +121,3 @@ Multi-directional flipbook support (PaperZD)
 
 ### Ver1.0 (2023/7/27)
 -Released
-
-## Brief:
-[youtu.be](https://youtu.be/KqNqgr5-3NU)  
-Anim To Sprite can make pattern-animation texture from animated skeletalmeshes, supporting multi-direction, outlines.  
-Normal maps are also created, allowing sprites to be expressed with a rich lighting effect.  
-
-CAUTION : These characters are not contained in this plugin.
-
-## Paper2D/ZD compatibility:
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/09/14/065405)  
-
-## Editor:  
-### Editor Utility Widget:  
-Equipped with Editor Utility Widget to capture textures and data for rendering sprites.  
-There are various capturing options and preview sprite.  
--various options:  
-  -directions  
-  -model (skeletal mesh / actor)  
-  -outlines  
-  -texture resolution  
--preview with animation and lighting
-
-### Export and import:
-Textures can be exported (as tga) and retouched with photoshop or other image editors.
-
-more about the editor  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212733)
-
-## Runtime:
-### Rendering:
-Sprites are drawn as billboards(camera-faced) or quads, ordinary lit or toon.
-
-CAUTION : These characters are not contained in this plugin.
-
-Multi-direction supported.  
-Good for quarter-view, too.  
-more about runtime functionalities  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212717)
-
-## Limitations / Known issues:
-Not very good with Virtual Shadow Maps  
-It can cause artifacts in shadows  
-Translucency capture is not supported  
-When capturing, "PixelDepthOffset" in the material removes the pixel  
-(it has 262144 times effect in orthographic view : probably an engine bug)  
