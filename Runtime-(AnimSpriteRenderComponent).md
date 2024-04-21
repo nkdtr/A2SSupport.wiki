@@ -58,9 +58,3 @@ Toon materials (MI_AnimSprite_Toon/ MI_AnimSprite_Toon_Billboard) cannot directl
 The best method for setting up light sources is likely to vary from application to application, but BP_LightFinder should serve as a sample.  
 
 For non-Toon materials (MI_AnimSprite / MI_AnimSprite_Billboard), no special precautions are required abount lighting.
-
-# Recommended Project Settings
-To make the pixel art look good, several rendering settings are recommended.  
-* Antialias Method=0
-* No VSM
-* No motion blur
