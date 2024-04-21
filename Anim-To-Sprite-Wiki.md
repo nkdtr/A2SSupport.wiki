@@ -47,67 +47,67 @@ Translucency capture is not supported
 When capturing, "PixelDepthOffset" in the material removes the pixel  
 (it has 262144 times effect in orthographic view : probably an engine bug)  
 
-## Release notes
-### Ver1.9.4 (2024/3/12)
+# Release notes
+## Ver1.9.4 (2024/3/12)
 -Added a tool bar button to launch the capture tool
 
-### Ver1.9.3 (2024/3/3)
+## Ver1.9.3 (2024/3/3)
 -Fix issue : First time of optional capture
 
-### Ver1.9.2(2024/1/14)
+## Ver1.9.2(2024/1/14)
 -Socket transform modifying option for billboard
 
-### Ver1.9.1 (2024/1/10)
+## Ver1.9.1 (2024/1/10)
 -Option to fix socket transform for billboard material  
 -Added a material for afterimage (using basecolor)  
 
-### Ver1.9 (2023/12/28)
+## Ver1.9 (2023/12/28)
 -Afterimage effect (Caution : Paper2D is not supported yet)  
 [nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/12/28/120248)
 
-### Ver1.8 (2023/12/6)
+## Ver1.8 (2023/12/6)
 -"Wake up" option (very advanced) to reduce intersections between sprites and walls especially in quarter-view  
 [nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/12/07/150241)
 
-### Ver1.7.2 (2023/12/5)
+## Ver1.7.2 (2023/12/5)
 -Fixed animation playrate issue
 
-### Ver1.7.1 (2023/11/27)
+## Ver1.7.1 (2023/11/27)
 -New option "Prefer Square Layout" to create textures as close to square as possible
 
-### Ver1.7 (2023/11/17)
+## Ver1.7 (2023/11/17)
 -Optional captures can now be selected from a template  
 -Toon material now supports separate outlines map
 
-### Ver1.6 (2023/11/7)
+## Ver1.6 (2023/11/7)
 -Emissive capture (as a new custom capture sample)  
 -Materials support emissive input  
 -Explicit additional texture index in custom capture for Paper2D sprite  
 -Fixed issue when animation playrate is not 1.0
 
-### Ver1.5 (2023/10/27)
+## Ver1.5 (2023/10/27)
 -Specular / Roughness / Metallic capture support (optional)  
 -And custom capture  
 [nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/10/27/180534)
 
-### Ver1.4 (2023/10/18)
+## Ver1.4 (2023/10/18)
 -Supported NiagaraSystem (with limitations)  
  See the page below for its details.  
 [nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/10/18/141656)
 
-### Ver1.3.2 (2023/10/17)
+## Ver1.3.2 (2023/10/17)
 -Supported modular characters with skeletalmesh parts those retarget pose using AnimBP(thanks to Corn Nuts)  
 -Fixed issue with LeaderPoseComponent in UE5.3
 
-### Ver1.3.1 (2023/9/17)
+## Ver1.3.1 (2023/9/17)
 -Fixed error (stop by null access)
 
-### Ver1.3 (2023/9/14)
+## Ver1.3 (2023/9/14)
 -Sockets preview in the EUW  
 -Sockets are exported to Paper2D Sprites  
 -Fixed issue (frame index error)
 
-### Ver1.2 (2023/9/7)
+## Ver1.2 (2023/9/7)
 -Paper2D Sprites/Flipbooks generation support.  
  Best with PaperZD :  
 Auto pixel size (flipbook characters are shown in the same size as their original Actor/SkeletalMesh)  
@@ -116,8 +116,8 @@ Auto pivot (the root point of the original characters become the pivot of sprite
 Multi-directional flipbook support (PaperZD)  
 [youtu.be](https://youtu.be/D7Z-B7ca7pA)
 
-### Ver1.1 (2023/9/1)
+## Ver1.1 (2023/9/1)
 -StaticMesh support
 
-### Ver1.0 (2023/7/27)
+## Ver1.0 (2023/7/27)
 -Released
