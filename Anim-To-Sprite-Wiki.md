@@ -12,7 +12,7 @@ mail : nkdtr2011@gmail.com
 
 # Features
 ## Paper2D/ZD compatibility
-[Paper2D/ZD support](../Paper2D---PaperZD-workflow)  
+[Paper2D/ZD support](../wiki/Paper2D---PaperZD-workflow)  
 
 ## Editor
 ### Editor Utility Widget
