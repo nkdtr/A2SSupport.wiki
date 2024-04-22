@@ -5,6 +5,9 @@ Intersections between 3D backgrounds and camera-facing sprites are often problem
 
 The Wake-up option eliminates this problem to some extent, but should be implemented with caution because it does not work well from a near-vertical perspective and other side effects are to be expected.  
 
+Caution:  
+This is only for AnimSpriteRender component (provided by A2S).  
+
 # How to setup
 When using material instances based on embedded materials (M_AnimSprite/M_AnimSprite_Toon), check "bWakeSprite" to enable this option.  
 "WakeRate" determines the strength of its effect.  
