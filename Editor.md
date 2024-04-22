@@ -39,40 +39,37 @@ These settings can be overridden for each animation.
 Details of the settings are described below.
 
 ### ③Animation list(combo box) and new animation
-To create a new animation
+#### To create a new animation
+Enter a new animation name in the textbox to the left of the "Add" button and then press the "Add" button to create a new animation.  
 
-Enter a new animation name in the textbox to the left of the "Add" button and then press the "Add" button to create a new animation.
-
-To select an existing animation
-
-Choose from the combobox below the text "Select Animation".
+#### To select an existing animation
+Choose from the combobox below the text "Select Animation".  
 
 ### ④Preview Sprite
-
-A preview of the animated sprite is displayed here.
-
-The display scale, orientation (if set), and animation speed can be changed via controls.
+A preview of the animated sprite is displayed here.  
+The display scale, orientation (if set), and animation speed can be changed via controls.  
 
 ### ⑤Capture Buttons
-
 Caution : Before doing this, animation should be set in the ⑥Animation specific capture settings. 
 
 #### Layout
-
-This button places actors and a frame indicating the capture area, allowing you to preview how they will be laid out on the texture.
-
-Back view may be the best for this.
+This button places actors and a frame indicating the capture area, allowing you to preview how they will be laid out on the texture.  
+Back view may be the best for this.  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/5b875e42-6229-4890-8ee3-33c39b2e5c2f)
 
 
 #### Capture
-Capture is performed and textures are generated.
-Textures are generated in the same folder as the AnimSpriteSet.
+Capture is performed and textures are generated.  
+Textures are generated in the same folder as the AnimSpriteSet.  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/614f7378-d7d4-429b-93f7-3b1bbccf9bda)  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/db5122ed-76e4-4062-984b-beee4d6ed502)  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/85a56206-f2d7-44d0-a866-0d7461876429)  
 
 
 ### ⑥Animation specific capture settings
-
-First, the Animation section must be set up.
-For "Anim to play" you can use AnimComposite as well as AnimSequence.
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/907b8fd7-c969-4ddf-ad70-bc48e9213bb3)  
+First, the Animation section must be set up.  
+For "Anim to play" you can use AnimComposite as well as AnimSequence.  
 
 Other items inherit common settings(②), but can be overridden by turning on the checkboxes on the left.
 
@@ -80,71 +77,50 @@ Other items inherit common settings(②), but can be overridden by turning on th
 ## Properties:
 
 ### [Cell Size]
-
-This determines the size of the sprite in the scene and its resolution on the texture.
-
-There are two ways to specify them.
-
-- By Resolution : Sprite's size is determined by PixelSize and resolution("ResolutionX" and "ResolutionY" properties)
-
-- By Size : Resolution is determined by PixelSize and Sprite's size("Cell Size" property)
-
-"PixelSize" property is a common item that specifies the size of a single pixel in unreal units.
+This determines the size of the sprite in the scene and its resolution on the texture.  
+There are two ways to specify them.  
+- By Resolution : Sprite's size is determined by PixelSize and resolution("ResolutionX" and "ResolutionY" properties)  
+- By Size : Resolution is determined by PixelSize and Sprite's size("Cell Size" property)  
+"PixelSize" property is a common item that specifies the size of a single pixel in unreal units.  
 
 ### [Pivot UV]
-
-Specifies the pivot point by a value relative to the sprite's size.
-(0.5, 0.5) means the center of the sprite.
-
-(0.5, 1.0) means the bottom center of the sprite.
+Specifies the pivot point by a value relative to the sprite's size.  
+(0.5, 0.5) means the center of the sprite.  
+(0.5, 1.0) means the bottom center of the sprite.  
 
 ### [Frame Rate]
-
-Specifies the number of frames per second.
-A higher number of frames allows for smoother animations, but increases the texture size.
+Specifies the number of frames per second.  
+A higher number of frames allows for smoother animations, but increases the texture size.  
 
 ### [Socket Names]
-
-Transforms are recorded for the specified sockets.
-
-This doesn't work well with Billboard materials (because they transform sprites according to the viewpoint).
+Transforms are recorded for the specified sockets.  
+This doesn't work well with Billboard materials (because they transform sprites according to the viewpoint).  
 
 ### [Model]
-
-Here, you specify the shape data that will be used as the source of the sprite.
-Two model types are available.
-
--Actor Class : Actor class (BP is good, too) with SkeletalMeshComponent
-
--Skeletal Mesh : Skeletal Mesh asset
-
-"Model Direction" property specifies which is the "forward" direction of the model.
-
-In most SkeletalMesh, Y+ is the forward direction, and in Actor, basically X+ is the forward direction.
+Here, you specify the shape data that will be used as the source of the sprite.  
+Two model types are available.  
+-Actor Class : Actor class (BP is good, too) with SkeletalMeshComponent  
+-Skeletal Mesh : Skeletal Mesh asset  
+"Model Direction" property specifies which is the "forward" direction of the model.  
+In most SkeletalMesh, Y+ is the forward direction, and in Actor, basically X+ is the forward direction.  
 
 ### [Animation]
-
-Specifies the original animation of the sprite.
-
-AnimSequence and AnimComposite are available here.
+Specifies the original animation of the sprite.  
+AnimSequence and AnimComposite are available here.  
 
 ### [Rotations]
-
-Rotation applied to the model.
-
-Multiple values makes multi-directional sprite (requires more texture size).
-
-This button allows you to switch the rotation of the preview.
+Rotation applied to the model.  
+Multiple values makes multi-directional sprite (requires more texture size).  
+This button allows you to switch the rotation of the preview.  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/dcdd6b62-ea0d-40cc-9264-1056df6ca008)  
 
 ### [Border Settings]
-
-Mainly for outlines.
-
-"DepthGapThreshold" specifies the depth gap (in unreal unit) threshold to make in-silhouette lines.
-
- Small "DepthGapThreshold" case (lines appear around the right arm)
-
- Large "DepthGapThreshold" case
+Mainly for outlines.  
+"DepthGapThreshold" specifies the depth gap (in unreal unit) threshold to make in-silhouette lines.  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/c326c0df-8b3b-42a8-81c9-c0ec99a70f4c)
+Small "DepthGapThreshold" case (lines appear around the right arm)  
+![image](https://github.com/nkdtr/A2SSupport/assets/10055954/aea9b24f-eb93-4fad-852d-06a48e37cb86)
+Large "DepthGapThreshold" case
 
 # Other Features
 ## To use modular characters
