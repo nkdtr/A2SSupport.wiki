@@ -93,7 +93,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 * Ver1.4 (2023/10/18)
 -Supported NiagaraSystem (with limitations)  
  See the page below for its details.  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/10/18/141656)
+[With NiagaraSystem](../Niagara-System)
 
 * Ver1.3.2 (2023/10/17)
 -Supported modular characters with skeletalmesh parts those retarget pose using AnimBP(thanks to Corn Nuts)  
