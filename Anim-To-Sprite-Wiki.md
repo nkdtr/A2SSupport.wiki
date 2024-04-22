@@ -110,11 +110,11 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 * Ver1.2 (2023/9/7)
 -Paper2D Sprites/Flipbooks generation support.  
  Best with PaperZD :  
+[Details about Paper2D/ZD support](../Paper2D---PaperZD-workflow)  
 Auto pixel size (flipbook characters are shown in the same size as their original Actor/SkeletalMesh)  
 Normal textures are also set  
 Auto pivot (the root point of the original characters become the pivot of sprites)  
 Multi-directional flipbook support (PaperZD)  
-[youtu.be](https://youtu.be/D7Z-B7ca7pA)
 
 * Ver1.1 (2023/9/1)
 -StaticMesh support
