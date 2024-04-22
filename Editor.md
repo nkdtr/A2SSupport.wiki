@@ -138,30 +138,25 @@ Caution : this character is not contained in the package
 To sync skeletal meshes, there are some optionss.
 
 #### 1 : SetLeaderPoseComponent (old : SetMasterPoseComponent)
-![Goblin02](https://github.com/nkdtr/A2SSupport/assets/10055954/d64423af-d571-4a8d-811f-6bf95e476e1d)
-
-Use MasterPoseComponent (Leader Pose Component in UE5.1 and later version) to combine the base SkeletalMeshComponent with the parts(they need to share the skeleton).
-
-[Modular Characters in Unreal Engine | Unreal Engine 5.0 Documentation](https://docs.unrealengine.com/5.0/en-US/modular-characters-in-unreal-engine/#masterposecomponent)
+![Goblin02](https://github.com/nkdtr/A2SSupport/assets/10055954/d64423af-d571-4a8d-811f-6bf95e476e1d)  
+Use MasterPoseComponent (Leader Pose Component in UE5.1 and later version) to combine the base SkeletalMeshComponent with the parts(they need to share the skeleton).  
+[Modular Characters in Unreal Engine | Unreal Engine 5.0 Documentation](https://docs.unrealengine.com/5.0/en-US/modular-characters-in-unreal-engine/#masterposecomponent)  
 
 #### 2 : AnimBP
-
-If skeletons differs between the base skeletal mesh and the parts, you need to use AnimBP to match the poses.
-
-Place the parts mesh under the base mesh in the hierarchy and parts should have AnimBP that copies / retargets poses from base.
-![CopyPoseFromMesh](https://github.com/nkdtr/A2SSupport/assets/10055954/4d7c4326-b6c5-4817-a327-d240618c7e56)
-
-![RetargetPoseFromMesh](https://github.com/nkdtr/A2SSupport/assets/10055954/ee1298d1-27ec-4a1f-865b-45fbf674938a)
+If skeletons differs between the base skeletal mesh and the parts, you need to use AnimBP to match the poses.  
+Place the parts mesh under the base mesh in the hierarchy and parts should have AnimBP that copies / retargets poses from base.  
+![CopyPoseFromMesh](https://github.com/nkdtr/A2SSupport/assets/10055954/4d7c4326-b6c5-4817-a327-d240618c7e56)  
+![RetargetPoseFromMesh](https://github.com/nkdtr/A2SSupport/assets/10055954/ee1298d1-27ec-4a1f-865b-45fbf674938a)  
 
 ## Retouching
 Textures can be exported (as .TGA files) and retouched in Photoshop or other image editors.
 
-begore
-![SwordmanSideAttack_BaseColor](https://github.com/nkdtr/A2SSupport/assets/10055954/134d4f7d-eb7e-4319-91c8-f9e730cfb5c0)
+* before
+![SwordmanSideAttack_BaseColor](https://github.com/nkdtr/A2SSupport/assets/10055954/134d4f7d-eb7e-4319-91c8-f9e730cfb5c0)  
 
-after
-![SwordmanSideAttack_BaseColor_retouch](https://github.com/nkdtr/A2SSupport/assets/10055954/92096a4e-a3b1-405f-b213-8d3e7e0cd9bb)
+* after
+![SwordmanSideAttack_BaseColor_retouch](https://github.com/nkdtr/A2SSupport/assets/10055954/92096a4e-a3b1-405f-b213-8d3e7e0cd9bb)  
 
 A slash effect have been added.
 
-By reimporting this over the original texture, the effect is added to the sprite animation.
+By reimporting this over the original texture, the effect is added to the sprite animation.  
