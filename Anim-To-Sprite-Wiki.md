@@ -63,11 +63,11 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 
 * Ver1.9 (2023/12/28)
 -Afterimage effect (Caution : Paper2D is not supported yet)  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/12/28/120248)
+[Afterimage Effect](../wiki/Afterimage-Effect)
 
 * Ver1.8 (2023/12/6)
 -"Wake up" option (very advanced) to reduce intersections between sprites and walls especially in quarter-view  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/12/07/150241)
+[Wake-up Option](../wiki/Wake‐up-Option)
 
 * Ver1.7.2 (2023/12/5)
 -Fixed animation playrate issue
