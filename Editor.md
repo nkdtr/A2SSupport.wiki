@@ -151,10 +151,10 @@ Place the parts mesh under the base mesh in the hierarchy and parts should have 
 ## Retouching
 Textures can be exported (as .TGA files) and retouched in Photoshop or other image editors.
 
-* before
+* before  
 ![SwordmanSideAttack_BaseColor](https://github.com/nkdtr/A2SSupport/assets/10055954/134d4f7d-eb7e-4319-91c8-f9e730cfb5c0)  
 
-* after
+* after  
 ![SwordmanSideAttack_BaseColor_retouch](https://github.com/nkdtr/A2SSupport/assets/10055954/92096a4e-a3b1-405f-b213-8d3e7e0cd9bb)  
 
 A slash effect have been added.
