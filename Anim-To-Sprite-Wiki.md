@@ -29,7 +29,7 @@ There are various capturing options and preview sprite.
 Textures can be exported (as tga) and retouched with photoshop or other image editors.
 
 more about the editor  
-[Editor](../Editor)
+[Editor](../wiki/Editor)
 
 ## Runtime:
 ### Rendering:
@@ -38,7 +38,7 @@ Sprites are drawn as billboards(camera-faced) or quads, ordinary lit or toon.
 Multi-direction supported.  
 Good for quarter-view, too.  
 more about runtime functionalities  
-[Runtime](../Runtime-(AnimSpriteRenderComponent))
+[Runtime](../wiki/Runtime-(AnimSpriteRenderComponent))
 
 ## Limitations / Known issues:
 Not very good with Virtual Shadow Maps  
@@ -88,12 +88,12 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 * Ver1.5 (2023/10/27)
 -Specular / Roughness / Metallic capture support (optional)  
 -And custom capture  
-[Additional Textures](../Additional-Textures)
+[Additional Textures](../wiki/Additional-Textures)
 
 * Ver1.4 (2023/10/18)
 -Supported NiagaraSystem (with limitations)  
  See the page below for its details.  
-[With NiagaraSystem](../Niagara-System)
+[With NiagaraSystem](../wiki/Niagara-System)
 
 * Ver1.3.2 (2023/10/17)
 -Supported modular characters with skeletalmesh parts those retarget pose using AnimBP(thanks to Corn Nuts)  
@@ -110,7 +110,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 * Ver1.2 (2023/9/7)
 -Paper2D Sprites/Flipbooks generation support.  
  Best with PaperZD :  
-[Details about Paper2D/ZD support](../Paper2D---PaperZD-workflow)  
+[Details about Paper2D/ZD support](../wiki/Paper2D---PaperZD-workflow)  
 Auto pixel size (flipbook characters are shown in the same size as their original Actor/SkeletalMesh)  
 Normal textures are also set  
 Auto pivot (the root point of the original characters become the pivot of sprites)  
