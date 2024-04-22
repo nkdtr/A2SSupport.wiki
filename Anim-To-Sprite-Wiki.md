@@ -12,7 +12,7 @@ mail : nkdtr2011@gmail.com
 
 # Features
 ## Paper2D/ZD compatibility
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/09/14/065405)  
+[Paper2D/ZD support](../Paper2D---PaperZD-workflow)  
 
 ## Editor
 ### Editor Utility Widget
@@ -29,7 +29,7 @@ There are various capturing options and preview sprite.
 Textures can be exported (as tga) and retouched with photoshop or other image editors.
 
 more about the editor  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212733)
+[Editor](../Editor)
 
 ## Runtime:
 ### Rendering:
@@ -38,7 +38,7 @@ Sprites are drawn as billboards(camera-faced) or quads, ordinary lit or toon.
 Multi-direction supported.  
 Good for quarter-view, too.  
 more about runtime functionalities  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/07/23/212717)
+[Runtime](../Runtime-(AnimSpriteRenderComponent))
 
 ## Limitations / Known issues:
 Not very good with Virtual Shadow Maps  
@@ -88,7 +88,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 * Ver1.5 (2023/10/27)
 -Specular / Roughness / Metallic capture support (optional)  
 -And custom capture  
-[nkdtr.hatenablog.com](https://nkdtr.hatenablog.com/entry/2023/10/27/180534)
+[Additional Textures](../Additional-Textures)
 
 * Ver1.4 (2023/10/18)
 -Supported NiagaraSystem (with limitations)  
