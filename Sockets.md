@@ -1,1 +1,0 @@
-A2S supports recording and using socket transforms.
