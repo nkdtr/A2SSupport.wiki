@@ -50,6 +50,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 # Release notes
 * Ver1.10.0 (2024/6/13)
 -Added option to inherit capture settings from existing animation when adding an animation
+![A2S_InheritOption](https://github.com/nkdtr/A2SSupport/assets/10055954/76e23615-7738-4a0a-a1f7-edb722096300)
 
 * Ver1.9.4 (2024/3/12)
 -Added a tool bar button to launch the capture tool
