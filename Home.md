@@ -48,6 +48,9 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 (it has 262144 times effect in orthographic view : probably an engine bug)  
 
 # Release notes
+* Ver1.10.0 (2024/6/13)
+-Added option to inherit capture settings from existing animation when adding an animation
+
 * Ver1.9.4 (2024/3/12)
 -Added a tool bar button to launch the capture tool
 
