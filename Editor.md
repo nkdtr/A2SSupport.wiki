@@ -96,6 +96,8 @@ A higher number of frames allows for smoother animations, but increases the text
 Transforms are recorded for the specified sockets.  
 This doesn't work well with Billboard materials (because they transform sprites according to the viewpoint).  
 
+[![youtu.be](http://img.youtube.com/vi/vyiRM2_jcp8/0.jpg)](https://youtu.be/vyiRM2_jcp8)
+
 ### [Model]
 Here, you specify the shape data that will be used as the source of the sprite.  
 Two model types are available.  
