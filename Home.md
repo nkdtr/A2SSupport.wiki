@@ -46,6 +46,7 @@ It can cause artifacts in shadows
 Translucency capture is not supported  
 When capturing, "PixelDepthOffset" in the material removes the pixel  
 (it has 262144 times effect in orthographic view : probably an engine bug)  
+Cloth simulations are not applied  
 
 # Release notes
 * Ver1.10.0 (2024/6/13)
