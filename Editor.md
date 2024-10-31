@@ -103,6 +103,7 @@ Here, you specify the shape data that will be used as the source of the sprite.
 Two model types are available.  
 -Actor Class : Actor class (BP is good, too) with SkeletalMeshComponent  
 -Skeletal Mesh : Skeletal Mesh asset  
+-Static Mesh : Static Mesh asset  
 "Model Direction" property specifies which is the "forward" direction of the model.  
 In most SkeletalMesh, Y+ is the forward direction, and in Actor, basically X+ is the forward direction.  
 
