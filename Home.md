@@ -41,8 +41,7 @@ more about runtime functionalities
 [Runtime](../wiki/Runtime-(AnimSpriteRenderComponent))
 
 ## Limitations / Known issues:
-Not very good with Virtual Shadow Maps  
-It can cause artifacts in shadows  
+Not very good with Virtual Shadow Maps : It can cause artifacts in shadows  
 Translucency capture is not supported  
 When capturing, "PixelDepthOffset" in the material removes the pixel  
 (it has 262144 times effect in orthographic view : probably an engine bug)  
