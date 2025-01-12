@@ -50,9 +50,9 @@ Cloth simulations are not applied
 # Release notes
 * Ver1.11.0 (coming soon)
 User interface / component usability updates.  
+-AnimSpriteSet Thumbnails reflecting the content instead of the default icon(for existing assets, loading will generate thumbnails and saving will save them.)  
 -Actors can now be spawned by dragging and dropping assets (AnimSpriteSet) into the level editor viewport.  
  The class of the generated Actor can be specified in the project settings.  
--AnimSpriteSet Thumbnails reflecting the content instead of the default icon(for existing assets, loading will generate thumbnails and saving will save them.)  
 -Added animation information to the AnimSpriteSet asset registry (can be viewed by mouse-over).  
 -AnimSpriteRenderComponent has new “AnimSpriteSet” and “AnimationToPlay” properties that allow it to operate more independently from Actor.  
 -AnimSpriteRenderComponent now changes the “orientation” of the sprite to account for the actor's rotation, even in the editor.  
