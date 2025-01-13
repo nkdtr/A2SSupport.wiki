@@ -48,7 +48,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 Cloth simulations are not applied  
 
 # Release notes
-* Ver1.11.0 (coming soon)
+* Ver1.11.0 (2025/1/13)
 User interface / component usability updates.  
 [Video](https://youtu.be/sd8WTm3m_14)  
 -AnimSpriteSet Thumbnails reflecting the content instead of the default icon(for existing assets, loading will generate thumbnails and saving will save them.)  
