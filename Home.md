@@ -50,6 +50,7 @@ Cloth simulations are not applied
 # Release notes
 * Ver1.11.0 (coming soon)
 User interface / component usability updates.  
+[Video](https://youtu.be/sd8WTm3m_14)  
 -AnimSpriteSet Thumbnails reflecting the content instead of the default icon(for existing assets, loading will generate thumbnails and saving will save them.)  
 -Actors can now be spawned by dragging and dropping assets (AnimSpriteSet) into the level editor viewport.  
  The class of the generated Actor can be specified in the project settings.  
