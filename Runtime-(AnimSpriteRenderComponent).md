@@ -14,7 +14,7 @@ BP_SideViewPawn (side view) and BP_QuarterViewPawn (quarter view) are provided a
 **Anim Sprite Set** : default sprite set  
 **Sprite Material Base** : base material to use (see [Materials](#materialinstances) below)  
 **Auto Rotate** : enable changing direction of sprite according to the Actor's orientation  
-**Use Subdivided Mesh** : if enabled, using subdivided plane instead of two-triangle plane. [Wake-up option](https://github.com/nkdtr/A2SSupport/wiki/Wake%E2%80%90up-Option)  
+**Use Subdivided Mesh** : if enabled, using subdivided plane instead of two-triangle plane. For [Wake-up option](https://github.com/nkdtr/A2SSupport/wiki/Wake%E2%80%90up-Option)  
 **Fix Socket Transform to Billboard** : move socket according to the rotation by billboard material  
 **Animation to Play** : default animation to play  
 
