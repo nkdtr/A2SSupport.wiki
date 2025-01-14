@@ -10,10 +10,15 @@ BP_SideViewPawn (side view) and BP_QuarterViewPawn (quarter view) are provided a
 ![image](https://github.com/nkdtr/A2SSupport/assets/10055954/fa31556c-80f1-48e9-aeea-24a803a4f7b0)
 
 2. Setup its properties  
-![image](https://github.com/nkdtr/A2SSupport/assets/10055954/5c29ac33-42c7-4852-9b6e-82fcb7477cd1)  
-  See "Features" below for details.
+![image](https://github.com/user-attachments/assets/0055a1e9-ef61-4b8b-8be2-0a3554a14a86)  
+**Anim Sprite Set** : default sprite set  
+**Sprite Material Base** : base material to use (see [Materials](#materialinstances) below)  
+**Auto Rotate** : enable changing direction of sprite according to the Actor's orientation  
+**Use Subdivided Mesh** : if enabled, using subdivided plane instead of two-triangle plane. [Wake-up option]("https://github.com/nkdtr/A2SSupport/wiki/Wake%E2%80%90up-Option")  
+**Fix Socket Transform to Billboard** : move socket according to the rotation by billboard material  
+**Animation to Play** : default animation to play  
 
-3. Set AnimSpriteSet to it  
+3. Set AnimSpriteSet to it(if it needs to be overridden by Actor)  
 ![image](https://github.com/nkdtr/A2SSupport/assets/10055954/35f0d6e4-a08e-4b3e-a3c9-6e9524557f4e)  
 
 # Sample maps
