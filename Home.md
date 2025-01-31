@@ -48,6 +48,15 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 Cloth simulations are not applied  
 
 # Release notes
+* Ver1.12.0 (coming soon)
+SDF(Signed Distance Field) creation support  
+-R channel:Signed Distance(in pixels | positive=outer, negative=inner) 
+-GB channel:Direction(normalized) from the closest point  
+-Euclidean/Manhattan distances supported  
+-To use this feature, a material with the parameter “SDF” is required.
+![image](https://github.com/user-attachments/assets/deb413e6-7a0b-4314-8a2f-c9dac7252429)
+
+
 * Ver1.11.0 (2025/1/13)
 User interface / component usability updates.  
 [Video](https://youtu.be/sd8WTm3m_14)  
