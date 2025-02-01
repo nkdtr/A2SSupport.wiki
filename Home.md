@@ -49,7 +49,7 @@ Cloth simulations are not applied
 
 # Release notes
 * Ver1.12.0 (coming soon)
-SDF(Signed Distance Field) creation support  
+SDF(Signed Distance Field) creation support (details here:[SDF Creation](../wiki/SDF-Creation))  
 -R channel:Signed Distance(in pixels | positive=outer, negative=inner) 
 -GB channel:Direction(normalized) from the closest point  
 -Euclidean/Manhattan distances supported  
