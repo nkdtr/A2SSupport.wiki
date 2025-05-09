@@ -48,7 +48,11 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 Cloth simulations are not applied  
 
 # Release notes
-* Ver1.12.0 (coming soon)
+* Ver1.12.1 (coming soon)  
+Transform information for SkeletalMeshComponent in ActorBP is now reflected in the socket position.
+
+
+* Ver1.12.0 (2025/2/9)  
 SDF(Signed Distance Field) creation support (details here:[SDF Creation](../wiki/SDF-Creation))  
 -R channel:Signed Distance(in pixels | positive=outer, negative=inner) 
 -GB channel:Direction(normalized) from the closest point  
@@ -57,7 +61,7 @@ SDF(Signed Distance Field) creation support (details here:[SDF Creation](../wiki
 ![image](https://github.com/user-attachments/assets/deb413e6-7a0b-4314-8a2f-c9dac7252429)
 
 
-* Ver1.11.0 (2025/1/13)
+* Ver1.11.0 (2025/1/13)  
 User interface / component usability updates.  
 [Video](https://youtu.be/sd8WTm3m_14)  
 -AnimSpriteSet Thumbnails reflecting the content instead of the default icon(for existing assets, loading will generate thumbnails and saving will save them.)  
@@ -67,70 +71,70 @@ User interface / component usability updates.
 -AnimSpriteRenderComponent has new “AnimSpriteSet” and “AnimationToPlay” properties that allow it to operate more independently from Actor.  
 -AnimSpriteRenderComponent now changes the “orientation” of the sprite to account for the actor's rotation, even in the editor.  
   
-* Ver1.10.0 (2024/6/13)
+* Ver1.10.0 (2024/6/13)  
 -Added option to inherit capture settings from existing animation when adding an animation
 ![A2S_InheritOption](https://github.com/nkdtr/A2SSupport/assets/10055954/76e23615-7738-4a0a-a1f7-edb722096300)
 
-* Ver1.9.4 (2024/3/12)
+* Ver1.9.4 (2024/3/12)  
 -Added a tool bar button to launch the capture tool
 
-* Ver1.9.3 (2024/3/3)
+* Ver1.9.3 (2024/3/3)  
 -Fix issue : First time of optional capture
 
-* Ver1.9.2(2024/1/14)
+* Ver1.9.2(2024/1/14)  
 -Socket transform modifying option for billboard
 
-* Ver1.9.1 (2024/1/10)
+* Ver1.9.1 (2024/1/10)  
 -Option to fix socket transform for billboard material  
 -Added a material for afterimage (using basecolor)  
 
-* Ver1.9 (2023/12/28)
+* Ver1.9 (2023/12/28)  
 -Afterimage effect (Caution : Paper2D is not supported yet)  
 [Afterimage Effect](../wiki/Afterimage-Effect)
 
-* Ver1.8 (2023/12/6)
+* Ver1.8 (2023/12/6)  
 -"Wake up" option (very advanced) to reduce intersections between sprites and walls especially in quarter-view  
 [Wake-up Option](../wiki/Wake‐up-Option)
 
-* Ver1.7.2 (2023/12/5)
+* Ver1.7.2 (2023/12/5)  
 -Fixed animation playrate issue
 
-* Ver1.7.1 (2023/11/27)
+* Ver1.7.1 (2023/11/27)  
 -New option "Prefer Square Layout" to create textures as close to square as possible
 
-* Ver1.7 (2023/11/17)
+* Ver1.7 (2023/11/17)  
 -Optional captures can now be selected from a template  
 -Toon material now supports separate outlines map
 
-* Ver1.6 (2023/11/7)
+* Ver1.6 (2023/11/7)  
 -Emissive capture (as a new custom capture sample)  
 -Materials support emissive input  
 -Explicit additional texture index in custom capture for Paper2D sprite  
 -Fixed issue when animation playrate is not 1.0
 
-* Ver1.5 (2023/10/27)
+* Ver1.5 (2023/10/27)  
 -Specular / Roughness / Metallic capture support (optional)  
 -And custom capture  
 [Additional Textures](../wiki/Additional-Textures)
 
-* Ver1.4 (2023/10/18)
+* Ver1.4 (2023/10/18)  
 -Supported NiagaraSystem (with limitations)  
  See the page below for its details.  
 [With NiagaraSystem](../wiki/Niagara-System)
 
-* Ver1.3.2 (2023/10/17)
+* Ver1.3.2 (2023/10/17)  
 -Supported modular characters with skeletalmesh parts those retarget pose using AnimBP(thanks to Corn Nuts)  
 -Fixed issue with LeaderPoseComponent in UE5.3
 
-* Ver1.3.1 (2023/9/17)
+* Ver1.3.1 (2023/9/17)  
 -Fixed error (stop by null access)
 
-* Ver1.3 (2023/9/14)
+* Ver1.3 (2023/9/14)  
 -Sockets preview in the EUW  
 -Sockets are exported to Paper2D Sprites  
 -Fixed issue (frame index error)
 
-* Ver1.2 (2023/9/7)
+* Ver1.2 (2023/9/7)  
 -Paper2D Sprites/Flipbooks generation support.  
  Best with PaperZD :  
 [Details about Paper2D/ZD support](../wiki/Paper2D---PaperZD-workflow)  
@@ -139,8 +143,8 @@ Normal textures are also set
 Auto pivot (the root point of the original characters become the pivot of sprites)  
 Multi-directional flipbook support (PaperZD)  
 
-* Ver1.1 (2023/9/1)
+* Ver1.1 (2023/9/1)  
 -StaticMesh support
 
-* Ver1.0 (2023/7/27)
+* Ver1.0 (2023/7/27)  
 -Released
