@@ -48,7 +48,7 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 Cloth simulations are not applied  
 
 # Release notes
-* Ver1.12.1 (coming soon)  
+* Ver1.12.1 (2025/5/12)  
 Transform information for SkeletalMeshComponent in ActorBP is now reflected in the socket position.
 
 
