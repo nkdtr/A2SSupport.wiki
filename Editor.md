@@ -107,6 +107,9 @@ Two model types are available.
 "Model Direction" property specifies which is the "forward" direction of the model.  
 In most SkeletalMesh, Y+ is the forward direction, and in Actor, basically X+ is the forward direction.  
 
+### [Cloth Sim]
+If checked, cloth simulation is enabled during capture.  
+
 ### [Animation]
 Specifies the original animation of the sprite.  
 AnimSequence and AnimComposite are available here.  
