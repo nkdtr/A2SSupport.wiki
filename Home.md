@@ -53,7 +53,7 @@ To warm-up cloth simulation at the starting frame of animation during capture.
 
 * Ver1.13.0 (2025/5/20)  
 Cloth simulation (during capture) support.  
-![image](https://github.com/user-attachments/assets/8c70f0c5-6db9-43c7-9c0f-0baee333203d)
+![image](https://github.com/user-attachments/assets/c1d47236-e6f3-4491-97f0-bcde94919840)
 
 
 * Ver1.12.1 (2025/5/12)  
