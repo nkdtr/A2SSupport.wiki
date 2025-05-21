@@ -45,9 +45,16 @@ Not very good with Virtual Shadow Maps : It can cause artifacts in shadows
 Translucency capture is not supported  
 When capturing, "PixelDepthOffset" in the material removes the pixel  
 (it has 262144 times effect in orthographic view : probably an engine bug)  
-Cloth simulations are not applied  
 
 # Release notes
+* Ver1.13.1 (2025/5/21)  
+To warm-up cloth simulation at the starting frame of animation during capture.  
+
+* Ver1.13.0 (2025/5/20)  
+Cloth simulation (during capture) support.  
+![image](https://github.com/user-attachments/assets/8c70f0c5-6db9-43c7-9c0f-0baee333203d)
+
+
 * Ver1.12.1 (2025/5/12)  
 Transform information for SkeletalMeshComponent in ActorBP is now reflected in the socket position.
 
