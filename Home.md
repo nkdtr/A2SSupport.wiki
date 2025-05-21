@@ -23,6 +23,7 @@ There are various capturing options and preview sprite.
   -model (skeletal mesh / actor)  
   -outlines  
   -texture resolution  
+  -cloth simulation  
 -preview with animation and lighting
 
 ### Export and import
