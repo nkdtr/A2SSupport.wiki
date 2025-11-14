@@ -48,6 +48,14 @@ When capturing, "PixelDepthOffset" in the material removes the pixel
 (it has 262144 times effect in orthographic view : probably an engine bug)  
 
 # Release notes
+* Ver1.14.0 (2025/11/14) **(UE5.7 and later)**  
+**Caution : From this version, sRGB textures (previously linear) are created for BaseColor(as a side effect of eliminating deprecated codes)**  
+  
+New feature : Option to capture lit images.  
+<img width="409" height="179" alt="image" src="https://github.com/user-attachments/assets/3e4b2789-a8e9-43d7-87a3-5cbdbd0c2b21" />  
+<img width="952" height="129" alt="image" src="https://github.com/user-attachments/assets/b94150be-b9a3-48c6-9382-8913b0a2b4a4" />  
+
+
 * Ver1.13.1 (2025/5/21)  
 To warm-up cloth simulation at the starting frame of animation during capture.  
 
